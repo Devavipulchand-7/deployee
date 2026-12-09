@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration from</title>
+</head>
+<body>
+    <from action = "#" method = "post">
+        <fieldset>
+            <legend>Student Details</legend>
+            <label for="Name">Student name :</label>
+            <input type="text" name="Name" id="name" required>
+            <br>
+            <label for="password">Password:</label>
+            <input type="Password" name ="password" id="password" required>
+            <br>
+            <label for="Age">Age :</label>
+            <input type="number" name="Age" id="age" required>
+            <br> 
+            <label> Gender : </label>
+            <input type="radio" value="Male" name=""gender>Male</input>
+            <input type="radio" value="Female" name=""gender>FeMale</input>
+            <input type="radio" value="Other" name=""gender>Other</input>
+            <br>
+            <label>Hobbies :</label>
+           <input type="checkbox" value="Male" name=""gender>Reading</input>
+           <input type="Checkbox" value="Male" name=""gender>Sports</input>
+           <input type="checkbox" value="Male" name=""gender>Music</input>
+        </fieldset>
+        <fieldset>
+            <legend> Address </legend>
+            <label for="Address"></label>
+            <textarea name="Address" id="Address" rows="5" cols="40" placeholder="Enter your Address"></textarea>
+            <br>
+            <label for="Name">City:</label>
+            <input type="text" name="Name" id="name" required>
+            <label for="Name">Pincode:</label>
+            <input type="number" max="7" min="5">
+            <br>
+        </fieldset>
+        <filedset>
+            <legend> Course </legend>
+        </filedset>
+        <br>
+        <filedset>
+            <legend> Course Details </legend>
+            <label foer="Course"> Select Course : </label>
+            <select name="Course" id="Course">
+                <optgroup label="UnderGradute">
+                    <Option value="Bcom">B.Com</Option>
+                    <Option value="Btech">B.tech</Option>
+                    <Option value="Bse">Bse</Option>
+                </optgroup>
+            </select>
+        </filedset>
+        <br>
+        <fieldset>
+            <legend>Date List</legend>
+            <label for="collage"> select collage :</label>
+            <Select name="Collage" id="collage">
+                <optgroup  label="Collage"></optgroup>
+                <option value="Aditya">Aditya University</option>
+                <option value="Kl ">Kl University</option>
+                <option value="Srm">Srm university</option>
+              </optgroup>
+            </Select>
+            <br>
+        </fieldset>
+        <fieldset>
+            <legend> Acedimic details</legend>
+            <label for="marks">Percentage :</label>
+            <input type="number" min="3">
+            <br>
+            <label>Acedamic performance :</label>
+            <meter value="75" min="0" max="100">75%</meter>
+            <br>
+            <label> For completion :</label>
+            <progress value="80" max="100">75%</progress>
+            <span>80%</span>
+            <br>
+        </fieldset>
+        <button type="Submit">Submit</button>
+        <button type="Reset">Reset</button>
+        <button type="button" onclick="alert('Student from ready')"></button>
+        </from>
+</body>
+</html>
